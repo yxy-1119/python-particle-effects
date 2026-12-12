@@ -1,0 +1,6 @@
+numpy
+pyvista
+Pillow
+moderngl
+glfw
+pygame
